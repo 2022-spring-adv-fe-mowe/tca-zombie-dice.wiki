@@ -1,5 +1,7 @@
 **#week-01 agenda/goals...**
 
+[week-01]
+
 . Slack
 ```
 2022-summer-agile.slack.com
